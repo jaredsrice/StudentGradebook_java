@@ -34,10 +34,11 @@ I wrote this code with the primary intention of growing my knowledge in Java fun
 - Chat GPT
 
 ### How AI was used
-- AI was used purely as a reference and learning tool while writing the program. I used Chat GPT to suggest general approaches, pseudocode ideas, asking for advice with stratagies on how to write something, asking for what syntax to use, or for websites that would have the answers I'm looking for. 
+- 
 
 ### Code/Snippets Influenced by AI
-- The only code I adopted from AI was my file saving/loading implementation, which I used as a reference example to understand the general approach I should use. 
+- 
+
 ### What I changed to Make It My Own
 -
 
