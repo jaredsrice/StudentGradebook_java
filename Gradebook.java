@@ -7,24 +7,22 @@ import java.io.PrintWriter;    // Makes writing text to a file much easier
 public class Gradebook 
 {
 
-    // This map links a Student ID (String) to a Student object
     private HashMap<String, Student> students;
 
-    // The name of the file where we store the data
     private String fileName;
 
-    // Constructor: sets up the empty map and the filename
+    // Gradebook constructor
     public Gradebook() 
     {
         students = new HashMap<String, Student>();
-        fileName = "gradebook.txt"; // Keeping it simple with a local text file
+        fileName = "gradebook.txt";
     }
 
     // Method to create a new student and put them in our map
     public void addStudent(String id, String name) 
     {
 
-        // Make sure we don't accidentally overwrite an existing student
+        // Check so we dont overwrite an existing student
         if (students.containsKey(id)) 
         {
             System.out.println("A student with that ID already exists.");
@@ -37,13 +35,13 @@ public class Gradebook
         System.out.println("Student added.");
     }
 
-    // Quick helper to check if an ID is in our map
+    // Checks if an ID is in our map
     public boolean studentExists(String id) 
     {
         return students.containsKey(id);
     }
 
-    // Finds a student by ID and adds a grade to their internal list
+    // Adds a grade through searching for a student by ID
     public void addGrade(String id, double grade) 
     {
 
@@ -59,7 +57,6 @@ public class Gradebook
         System.out.println("Grade added.");
     }
 
-    // Prints out the full profile of one student
     public void displayStudent(String id) 
     {
 
@@ -75,14 +72,14 @@ public class Gradebook
         System.out.println("Name: " + student.getName());
         System.out.println("Grades: " + student.getGradesAsString());
 
-        // Check if they have grades so we don't print "0.00" for an empty list
+        // Check if they have grades so we don't print 0.00 for emplty list
         if (student.getGradeCount() == 0) 
         {
             System.out.println("Average: No grades yet");
         } 
         else 
         {
-            // Limits the average to 2 decimal places
+            // Limits avg to 2 decimal places
             System.out.println("Average: " + String.format("%.2f", student.getAverage()));
         }
     }
@@ -122,14 +119,13 @@ public class Gradebook
 
         try 
         {
-            // PrintWriter makes it easy to write strings just like System.out.println
+        
             PrintWriter writer = new PrintWriter(new FileWriter(fileName));
 
             for (String id : students.keySet()) 
             {
                 Student student = students.get(id);
 
-                // We use "|" as a separator because names or IDs might have spaces
                 writer.print(student.getId());
                 writer.print("|");
                 writer.print(student.getName());
@@ -137,7 +133,7 @@ public class Gradebook
                 writer.println(student.getGradesAsString());
             }
 
-            writer.close(); // Important: must close to actually save the file!
+            writer.close(); 
             System.out.println("Gradebook saved.");
 
         } 
@@ -156,7 +152,6 @@ public class Gradebook
         {
             BufferedReader reader = new BufferedReader(new FileReader(fileName));
 
-            // Start with a fresh map so we don't have duplicates
             students.clear();
             String line = reader.readLine();
 
@@ -173,7 +168,7 @@ public class Gradebook
 
                     Student student = new Student(id, name);
 
-                    // If there's a third part, it's the list of grades (comma-separated)
+                    // If there are grades, split them by commas and add them
                     if (parts.length == 3 && !parts[2].isEmpty()) 
                     {
                         String[] gradeValues = parts[2].split(",");
@@ -195,7 +190,7 @@ public class Gradebook
                     students.put(id, student);
                 }
 
-                line = reader.readLine(); // Move to the next line in the file
+                line = reader.readLine(); 
             }
 
             reader.close();
@@ -208,7 +203,6 @@ public class Gradebook
 
         catch (Exception e) 
         {
-            // This usually means the file doesn't exist yet, which is fine
             System.out.println("No saved gradebook found.");
         }
     }
