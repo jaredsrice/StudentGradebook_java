@@ -4,7 +4,7 @@ I developed a Java based console app that can function as a student gradebook. T
 I wrote this code with the primary intention of growing my knowledge in Java fundamentals and furthering my understanding of object oriented programming. Since this was my first time working with Java, the project helped me become more comfortable with the language’s syntax, structure, and built in libraries. It also improved my understanding of OOP concepts, since Java requires a basic level of object oriented design to build functional programs.
 
 
-[Software Demo Video](https://youtu.be/V5T_0bZFQ-w)
+[Software Demo Video](https://youtu.be/frGyJy27nQ0)
 
 # Development Environment
 
