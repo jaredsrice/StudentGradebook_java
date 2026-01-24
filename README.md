@@ -3,9 +3,8 @@ I developed a Java based console app that can function as a student gradebook. T
 
 I wrote this code with the primary intention of growing my knowledge in Java fundamentals and furthering my understanding of object oriented programming. Since this was my first time working with Java, the project helped me become more comfortable with the language’s syntax, structure, and built in libraries. It also improved my understanding of OOP concepts, since Java requires a basic level of object oriented design to build functional programs.
 
-{Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running and a walkthrough of the code. Focus should be on sharing what you learned about the language syntax.}
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/V5T_0bZFQ-w)
 
 # Development Environment
 
@@ -30,17 +29,4 @@ I wrote this code with the primary intention of growing my knowledge in Java fun
 
 # AI Disclosure
 
-### Tool Used
-- Chat GPT
-
-### How AI was used
-- 
-
-### Code/Snippets Influenced by AI
-- 
-
-### What I changed to Make It My Own
--
-
-### What I Learned
--
+- I used ChatGPT as a learning and reference tool throughout this project to help me think through design approaches, review pseudocode ideas, clarify syntax, and identify resources for further study. In one specific section of my code regarding my loadFromFile() method in my Gradebook class. I asked for direct assistance with a small snippet. I did not copy it verbatim; I renamed variables, utilized specific aspects that I needed for my code, made sure the logic worked for my existing structure and integrated it into my existing structure. Through this process, I learned more about regex and how .split functions specifically for java. 
