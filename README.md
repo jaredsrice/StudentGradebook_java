@@ -1,5 +1,5 @@
 # Overview
-I developed a Java based console app that can function as a student gradebook. The program allows users to add students, record their grades, caluclate grade averages, display student information, and also save/load data from a file so that the information can persist between program instances. 
+I developed a Java based console app that can function as a student gradebook. The program allows users to add students, record their grades, calculate grade averages, display student information, and also save/load data from a file so that the information can persist between program instances. 
 
 I wrote this code with the primary intention of growing my knowledge in Java fundamentals and furthering my understanding of object oriented programming. Since this was my first time working with Java, the project helped me become more comfortable with the language’s syntax, structure, and built in libraries. It also improved my understanding of OOP concepts, since Java requires a basic level of object oriented design to build functional programs.
 
@@ -9,7 +9,7 @@ I wrote this code with the primary intention of growing my knowledge in Java fun
 # Development Environment
 
 - Visual Studio Code
-- JAva Development Kit
+- Java Development Kit
 - Java Extension Pack for VS Code
 - Git / Github
 
@@ -25,7 +25,7 @@ I wrote this code with the primary intention of growing my knowledge in Java fun
 
 - I'd want to implement a remove student feature in the future, as I didn't want to add unnecessary complexity for this entry level Java project.
 - I'd also want to implement an 'edit' feature to alter student names, grades, or ID's. Currently I can only add. 
-- I also know my code probably isn't the most effienct in terms of the actual language, but that was done intentionally since a lot of the code written was familiar based on other languages I've learned. Eventually I'd want to make the code more efficient. 
+- I also know my code probably isn't the most efficient in terms of the actual language, but that was done intentionally since a lot of the code written was familiar based on other languages I've learned. Eventually I'd want to make the code more efficient. 
 
 # AI Disclosure
 
