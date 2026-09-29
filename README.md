@@ -1,5 +1,6 @@
-# Overview
-I developed a Java based console app that can function as a student gradebook. The program allows users to add students, record their grades, calculate grade averages, display student information, and also save/load data from a file so that the information can persist between program instances. 
+# Student Gradebook
+
+I built a Java console app for keeping track of students and grades. It can add students, record grades, calculate averages, and save or load the data between runs.
 
 I wrote this code with the primary intention of growing my knowledge in Java fundamentals and furthering my understanding of object oriented programming. Since this was my first time working with Java, the project helped me become more comfortable with the language’s syntax, structure, and built in libraries. It also improved my understanding of OOP concepts, since Java requires a basic level of object oriented design to build functional programs.
 
